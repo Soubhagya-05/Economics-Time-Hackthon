@@ -1,0 +1,49 @@
+.recommendation {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  color: var(--color-primary);
+  background: var(--color-surface);
+}
+
+.content {
+  min-width: 0;
+}
+
+.content h3 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.content p {
+  max-width: 780px;
+  margin: 8px 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .recommendation {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .recommendation button {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+}
